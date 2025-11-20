@@ -1,0 +1,115 @@
+/* ===== STYLES SYSTÈME ARGAN ===== */
+.root {
+    -fx-background-color: #f5e6d3;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.tab-pane {
+    -fx-background-color: #f5e6d3;
+}
+
+.tab {
+    -fx-background-color: #d7ccc8;
+    -fx-text-fill: #5d4037;
+    -fx-font-weight: bold;
+}
+
+.tab:selected {
+    -fx-background-color: #a1887f;
+    -fx-text-fill: white;
+}
+
+.table-view {
+    -fx-background-color: #f5e6d3;
+    -fx-border-color: #bcaaa4;
+}
+
+.table-view .column-header {
+    -fx-background-color: #d7ccc8;
+    -fx-text-fill: #5d4037;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #5d4037;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #a1887f;
+    -fx-text-fill: white;
+}
+
+.button {
+    -fx-background-color: #a1887f;
+    -fx-text-fill: white;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8 15;
+    -fx-font-weight: bold;
+}
+
+.button:hover {
+    -fx-background-color: #8d6e63;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.button:pressed {
+    -fx-background-color: #6d4c41;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+
+.label {
+    -fx-text-fill: #5d4037;
+    -fx-font-weight: bold;
+}
+
+/* Menu improvements */
+.menu-bar {
+    -fx-background-color: #d7ccc8;
+}
+
+.menu-bar .menu {
+    -fx-text-fill: #5d4037;
+    -fx-font-weight: bold;
+}
+
+.menu-bar .menu-item {
+    -fx-background-color: #f5e6d3;
+    -fx-text-fill: #5d4037;
+}
+
+.menu-bar .menu-item:hover {
+    -fx-background-color: #a1887f;
+    -fx-text-fill: white;
+}
+
+/* Form panels for add/edit pages */
+.form-panel, .dialog-pane {
+    -fx-background-color: #f8f0e9;
+    -fx-border-color: #d7ccc8;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 15;
+}
+
+.form-panel .label, .dialog-pane .label {
+    -fx-text-fill: #5d4037;
+    -fx-font-weight: bold;
+}
+
+/* Text fields */
+.text-field, .text-area, .combo-box {
+    -fx-background-color: white;
+    -fx-text-fill: #5d4037;
+    -fx-border-color: #bcaaa4;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.text-field:focused, .text-area:focused, .combo-box:focused {
+    -fx-border-color: #a1887f;
+    -fx-border-width: 2;
+}
